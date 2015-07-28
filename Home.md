@@ -2,4 +2,4 @@
 
 ## General Notes
 
-* [Preparing for a Release]
+* [Preparing for a Release](https://github.com/locp/cassandra/wiki/Preparing-for-a-Release)
