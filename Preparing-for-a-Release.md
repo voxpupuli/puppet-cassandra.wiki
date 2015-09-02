@@ -22,7 +22,13 @@
   done
   ```
 
+* Switch to the master branch and merge the release branch onto it.
+
 * Update the CHANGELOG.
+
+* Publish a new README to http://locp.github.io/cassandra.
+
+* Merge the gh-pages branch onto the master
 
 * Edit the metadata with the new release number with one of the following:
 
@@ -37,23 +43,36 @@
 
 * Create a tag of the version number using:
   ```shell
-  git tag 1.2.3
-  git push --tags
+  rake module:tag
+  git push --all --tags
   ```
 
-* Run `spec build` and upload the package to the forge.
+* Run the following:
+
+  ```shell
+  rake module:clean
+  spec build
+  rake module:push
+  ```
 
 A suitable template for an issue to be raised to track the steps required to complete a release could be:
 
 ```
+# Release Preparation
 - [ ] A branch has been created for the release (e.g. v1.2.3)
 - [ ] All branches have been merged onto the release branch.
 - [ ] All spec tests are passing as expected.
 - [ ] All beaker tests are passing as expected.
+
+# Release Build and Upload (master branch)
+- [ ] Merge the release branch onto the master.
 - [ ] The change log has been updated.
+- [ ] The http://locp.github.io/cassandra page has been updated.
+- [ ] gh-pages branch has been merged onto the master branch.
 - [ ] The metadata has been updated.
 - [ ] The package has been built and uploaded to Puppet Forge.
+
+# Post Release
 - [ ] The milestone associated with the release has been closed.
 - [ ] All branches associated with issues closed down in the release have been deleted.
-- [ ] The http://locp.github.io/cassandra page has been updated.
 - [ ] A message has been posted to https://gitter.im/locp/cassandra
