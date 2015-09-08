@@ -51,7 +51,7 @@
 
   ```shell
   rake module:clean
-  spec build
+  rake build
   rake module:push
   ```
 
