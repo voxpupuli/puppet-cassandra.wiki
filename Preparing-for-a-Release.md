@@ -1,5 +1,7 @@
 # Pre-Release Preparation
 
+**IMPORTANT:** The version of the release should strictly follow the SemVer Specification (http://semver.org/spec/v2.0.0.html).
+
 * Ensure all tests pass as expected.  There should already be a branch named
   after the release (e.g. v1.2.3) so merge all relevant branches onto it
   beforehand.  To find out which branches require to be merged in, run the
@@ -24,7 +26,27 @@
 
 * Switch to the master branch and merge the release branch onto it.
 
-* Update the CHANGELOG.
+* Update the CHANGELOG.  A suitable template for the change could be:
+
+  ```
+   ##YYYY-MM-DD - Release X.Y.Z ([diff](https://github.com/locp/cassandra/compare/1.5.0...X.Y.Z))
+
+   ### Summary
+
+   A short summary of what has been changed in this release.
+
+   ### Features
+
+   * N/A
+
+   ### Bugfixes
+
+   * N/A
+
+   ### Improvements
+
+   * N/A
+   ```
 
 * Publish a new README to http://locp.github.io/cassandra.
 
@@ -44,7 +66,8 @@
 * Create a tag of the version number using:
   ```shell
   rake module:tag
-  git push --all --tags
+  git push
+  git push --tags
   ```
 
 * Run the following:
@@ -67,9 +90,11 @@ A suitable template for an issue to be raised to track the steps required to com
 # Release Build and Upload (master branch)
 - [ ] Merge the release branch onto the master.
 - [ ] The change log has been updated.
+- [ ] The updated master branch has been pushed to origin.
 - [ ] The http://locp.github.io/cassandra page has been updated.
 - [ ] gh-pages branch has been merged onto the master branch.
 - [ ] The metadata has been updated.
+- [ ] A tag has been created.
 - [ ] The package has been built and uploaded to Puppet Forge.
 
 # Post Release
