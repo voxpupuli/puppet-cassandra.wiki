@@ -75,7 +75,7 @@ Basically the transition could be summarised as:
 
 * A functional compromise had to be made concerning the firewall.
 * A further compromise had to be made concerning the running of Travis against pull requests in the interest of security.
-* The benefits of the increased performance on the release pipeline and the increased transparency of the process seem to outweigh these detriments.
+* The benefits of the increases in performance on the release pipeline and the transparency of the process seem to outweigh these detriments.
 
 # References
 [1] - *Beaker: Docker Support*, available at https://github.com/puppetlabs/beaker/wiki/Docker-Support.
