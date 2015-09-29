@@ -63,10 +63,19 @@ ubuntu-server-1204-x64|2:05|3:37|
 ubuntu-server-1404-x64|1:10|4:41|
 **TOTAL**|**6:26**|**19:30**|
 
-This equates to a 41% improvement in performance.  Another advantage of Docker over Vagrant is if the node that the beaker tests are running on is a virtual node.  Having a hypervisor running on top of another hypervisor has a pretty bad effect on performance.  This leads onto....
+This equates to a 41% improvement in performance.  Another advantage of Docker over Vagrant is if the node that the beaker tests are running on is a virtual node.  Having a hypervisor running on top of another hypervisor has a pretty bad effect on performance.
+
+One problem encountered was that the Docker image for CentOS 6 does not behave well with iptables.  Therefore the firewall tests for the platform don't work.  It works fine for CentOS 7, Debian 7, Ubuntu 12.04 and 14.04.  Therefore the beaker manifest was altered to skip including the firewall class on the CentOS 6 platform.
 
 ## Spawning an AWS Node from Travis
-Using the Fog AWS API [3] to spawn a virtual node and then run the docker tests on it.  All of this was done with security provided with Travis encryption [4].
+To also show the results of acceptances tests on Travis to increase the transparency of the project, the tests are now using the Fog AWS API [3] to spawn a virtual node and then run the docker tests on it.  All of this was done with security provided with Travis encryption [4].  One side effect of this was that the running of Travis tests on GitHub pull requests has had to be disabled to avoid the overriding of the criteria of when the AWS node should be spun up as this costs me money.
+
+## Conclusions
+Basically the transition could be summarised as:
+
+* A functional compromise had to be made concerning the firewall.
+* A further compromise had to be made concerning the running of Travis against pull requests in the interest of security.
+* The benefits of the increased performance on the release pipeline and the increased transparency of the process seem to outweigh these detriments.
 
 # References
 [1] - *Beaker: Docker Support*, available at https://github.com/puppetlabs/beaker/wiki/Docker-Support.
