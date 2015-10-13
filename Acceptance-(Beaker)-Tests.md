@@ -18,6 +18,10 @@ ubuntu-server-1404-x64|3:06|7:04|
 I also wanted a solution other than simply upgrading my laptop.  This was because it was a rather lazy solution, I am rather tight with money and most importantly I wanted to increase the transparency testing and previously the acceptance tests were not available to be seen.
 
 # Solutions
+
+![](https://github.com/locp/cassandra/blob/gh-pages/images/plantuml_2015-10-10T14-14-16.png)
+
+
 ## Docker Containers Instead of Vagrant Nodes
 Firstly, I looked at changing the hypervisor for the beaker nodes from Vagrant to Docker [1].  This is all carried out in the node files configured for beaker [2].  In brief, for CentOS 7, this involved changing the file from:
 
