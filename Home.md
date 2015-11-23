@@ -1,4 +1,4 @@
-# Welcome to the cassandra wiki!
+# locp-cassandra (Puppet Module): Installs Cassandra, DataStax Agent & OpsCenter on RHEL/Ubuntu/Debian.
 
 ## General Notes
 
