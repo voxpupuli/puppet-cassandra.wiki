@@ -4,4 +4,8 @@
 
 * [Preparing for a Release](https://github.com/locp/cassandra/wiki/Preparing-for-a-Release)
   * [Acceptance (Beaker) Tests](https://github.com/locp/cassandra/wiki/Acceptance-(Beaker)-Tests)
-* [Downloads](https://github.com/locp/cassandra/wiki/Downloads)
+
+## Links
+
+* DataStax
+  * [Compatible versions of DataStax Enterprise and Cassandra](http://docs.datastax.com/en/landing_page/doc/landing_page/compatibilityDocument.html)
