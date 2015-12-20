@@ -90,9 +90,6 @@ A suitable template for an issue to be raised to track the steps required to com
 # Release Build and Upload (master branch)
 - [ ] Merge the release branch onto the master.
 - [ ] The change log has been updated.
-- [ ] The updated master branch has been pushed to origin.
-- [ ] The http://locp.github.io/cassandra page has been updated.
-- [ ] gh-pages branch has been merged onto the master branch.
 - [ ] The metadata has been updated.
 - [ ] A tag has been created.
 - [ ] The package has been built and uploaded to Puppet Forge.
