@@ -98,5 +98,6 @@ A suitable template for an issue to be raised to track the steps required to com
 
 # Post Release
 - [ ] The milestone associated with the release has been closed.
+- [ ] Master branch has been merged onto `nightly_build` branch.
 - [ ] All branches associated with issues closed down in the release have been deleted.
 - [ ] A message has been posted to https://gitter.im/locp/cassandra
