@@ -50,9 +50,6 @@
 
   If required, update the copyright notice (see
   https://www.gnu.org/prep/maintain/html_node/Copyright-Notices.html).
-* Publish a new README to http://locp.github.io/cassandra.
-
-* Merge the gh-pages branch onto the master
 
 * Edit the metadata with the new release number with one of the following:
 
