@@ -1,11 +1,12 @@
-# locp-cassandra (Puppet Module): Installs Cassandra, DataStax Agent & OpsCenter on RHEL/Ubuntu/Debian.
+# locp-cassandra (Puppet Module)
+## Installs Cassandra, DataStax Agent & OpsCenter on RHEL/Ubuntu/Debian.
 
-## General Notes
+### General Notes
 
 * [Preparing for a Release](https://github.com/locp/cassandra/wiki/Preparing-for-a-Release)
   * [Acceptance (Beaker) Tests](https://github.com/locp/cassandra/wiki/Acceptance-(Beaker)-Tests)
 
-## Links
+### Links
 
 * DataStax
   * [Compatible versions of DataStax Enterprise and Cassandra](http://docs.datastax.com/en/landing_page/doc/landing_page/compatibilityDocument.html)
