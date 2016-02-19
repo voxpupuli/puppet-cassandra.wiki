@@ -81,7 +81,7 @@ A suitable template for an issue to be raised to track the steps required to com
 
 ```
 # Release Preparation
-- [ ] A branch has been created for the release (e.g. v1.2.3)
+- [ ] A branch has been created for the release (e.g. release/v1.2.3)
 - [ ] All branches have been merged onto the release branch.
 - [ ] All spec tests are passing as expected.
 - [ ] All beaker tests are passing as expected.
