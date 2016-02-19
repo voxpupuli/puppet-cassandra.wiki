@@ -3,7 +3,7 @@
 **IMPORTANT:** The version of the release should strictly follow the SemVer Specification (http://semver.org/spec/v2.0.0.html).
 
 * Ensure all tests pass as expected.  There should already be a branch named
-  after the release (e.g. v1.2.3) so merge all relevant branches onto it
+  after the release (e.g. release/v1.2.3) so merge all relevant branches onto it
   beforehand.  To find out which branches require to be merged in, run the
   following:
 
