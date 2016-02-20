@@ -2,10 +2,10 @@
 
 **IMPORTANT:** The version of the release should strictly follow the SemVer Specification (http://semver.org/spec/v2.0.0.html).
 
-* Ensure all tests pass as expected.  There should already be a branch named
-  after the release (e.g. release/v1.2.3) so merge all relevant branches onto it
-  beforehand.  To find out which branches require to be merged in, run the
-  following:
+* Create a branch that will have acceptance tests run against it.  This will be named after the issue number
+  that was raised to track the release and the name of the release.  For example (release/42/v1.2.3).
+* Ensure all tests pass as expected.  Merge all relevant branches onto the release branch.  To find out which
+  branches require to be merged in, run the following:
 
   ```git branch -a --no-merged```
 
