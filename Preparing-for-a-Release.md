@@ -3,7 +3,7 @@
 **IMPORTANT:** The version of the release should strictly follow the SemVer Specification (http://semver.org/spec/v2.0.0.html).
 
 * Create a branch that will have acceptance tests run against it.  This will be named after the issue number
-  that was raised to track the release and the name of the release.  For example (release/42/v1.2.3).
+  that was raised to track the release and the name of the release.  For example `release/42/v1.2.3`.
 * Ensure all tests pass as expected.  Merge all relevant branches onto the release branch.  To find out which
   branches require to be merged in, run the following:
 
