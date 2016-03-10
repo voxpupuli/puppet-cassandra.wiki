@@ -81,7 +81,7 @@ A suitable template for an issue to be raised to track the steps required to com
 
 ```
 # Release Preparation
-- [ ] A branch has been created for the release (e.g. release/v1.2.3)
+- [ ] A branch has been created for the release (e.g. release/42/v1.2.3)
 - [ ] All branches have been merged onto the release branch.
 - [ ] All spec tests are passing as expected.
 - [ ] All beaker tests are passing as expected.
@@ -91,11 +91,11 @@ A suitable template for an issue to be raised to track the steps required to com
 - [ ] Contributors of pull requests have been acknowledged.
 - [ ] The change log has been updated.
 - [ ] The metadata has been updated.
-- [ ] A tag has been created.
-- [ ] The package has been built and uploaded to Puppet Forge.
+- [ ] A tag has been created branch (automatically done).
+- [ ] The package has been built and uploaded to Puppet Forge branch (automatically done).
 
 # Post Release
 - [ ] The milestone associated with the release has been closed.
-- [ ] Master branch has been merged onto `nightly_build` branch.
+- [ ] Master branch has been merged onto `release/latest` branch (automatically done).
 - [ ] All branches associated with issues closed down in the release have been deleted.
 - [ ] A message has been posted to https://gitter.im/locp/cassandra
