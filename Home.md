@@ -6,6 +6,9 @@
 * [Preparing for a Release](https://github.com/locp/cassandra/wiki/Preparing-for-a-Release)
   * [Acceptance (Beaker) Tests](https://github.com/locp/cassandra/wiki/Acceptance-(Beaker)-Tests)
 
+### SonarQube
+https://groups.google.com/forum/#!topic/sonarqube/DtwSVFsMzu4
+
 ### Links
 
 * DataStax
