@@ -19,7 +19,7 @@ I also wanted a solution other than simply upgrading my laptop.  This was becaus
 
 # Solutions
 
-![](https://github.com/locp/cassandra/blob/gh-pages/images/plantuml_2015-10-10T14-14-16.png)
+![](https://cloud.githubusercontent.com/assets/12378663/14579789/0ef97362-03af-11e6-9c27-26cb01f3e6fa.png)
 
 
 ## Docker Containers Instead of Vagrant Nodes
