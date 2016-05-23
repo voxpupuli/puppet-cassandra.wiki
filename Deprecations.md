@@ -2,8 +2,8 @@
 
 | Deprecated In | Removed In | Description                |
 |---------------|------------|----------------------------|
-| 1.23.0        | N/A        | [cassandra::opscenter](https://github.com/locp/cassandra/wiki/DEP-019)
-| 1.23.0        | N/A        | [cassandra::datastax_agent](https://github.com/locp/cassandra/wiki/DEP-018)
+| N/A           | N/A        | [cassandra::opscenter](https://github.com/locp/cassandra/wiki/DEP-019)
+| N/A           | N/A        | [cassandra::datastax_agent](https://github.com/locp/cassandra/wiki/DEP-018)
 | 1.23.0        | N/A        | [cassandra::env](https://github.com/locp/cassandra/wiki/DEP-017) |
 | 1.15.0        | N/A        | [cassandra::optutils::ensure](https://github.com/locp/cassandra/wiki/DEP-016) |
 | 1.15.0        | N/A        | [cassandra::opscenter::ensure](https://github.com/locp/cassandra/wiki/DEP-016) |
