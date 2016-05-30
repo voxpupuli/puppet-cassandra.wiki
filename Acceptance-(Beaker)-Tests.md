@@ -82,9 +82,11 @@ Basically the transition could be summarised as:
 * The benefits of the increases in performance on the release pipeline and the transparency of the process seem to outweigh these detriments.
 
 # References
-[1] - *Beaker: Docker Support*, available at https://github.com/puppetlabs/beaker/wiki/Docker-Support.
+[1] - *Beaker: Docker Support*, available at
+https://github.com/puppetlabs/beaker/blob/master/docs/Docker-Support.md.
 
-[2] - *Beaker: How to Write a Beaker Test for a Module*, available at https://github.com/puppetlabs/beaker/wiki/How-to-Write-a-Beaker-Test-for-a-Module.
+[2] - *Beaker: How to Write a Beaker Test for a Module*, available at
+https://github.com/puppetlabs/beaker/blob/master/docs/README.md.
 
 [3] - *Module for the 'fog' gem to support Amazon Web Services http://aws.amazon.com/*, available at https://github.com/fog/fog-aws
 
