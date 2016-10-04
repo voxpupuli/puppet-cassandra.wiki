@@ -89,7 +89,7 @@ A suitable template for an issue to be raised to track the steps required to com
 # Release Build and Upload (master branch)
 - [ ] Merge the release branch onto the master.
 - [ ] Contributors of pull requests have been acknowledged.
-- [ ] The change log has been updated.
+- [ ] The change log has been updated (on the changelog branch if supporting legacy branches).
 - [ ] The metadata has been updated.
 - [ ] A tag has been created branch (automatically done).
 - [ ] The package has been built and uploaded to Puppet Forge branch (automatically done).
