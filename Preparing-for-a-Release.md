@@ -85,6 +85,13 @@ A suitable template for an issue to be raised to track the steps required to com
 - [ ] All branches have been merged onto the release branch.
 - [ ] All spec tests are passing as expected.
 - [ ] All beaker tests are passing as expected.
+  - [ ] rake beaker:aws_centos6
+  - [ ] rake beaker:aws_centos7
+  - [ ] rake beaker:aws_debian8
+  - [ ] rake beaker:aws_ubuntu12
+  - [ ] rake beaker:aws_ubuntu14
+  - [ ] rake beaker:aws_ubuntu16
+  - [ ] rake beaker:circle_debian7
 
 # Release Build and Upload (master branch)
 - [ ] Merge the release branch onto the master.
