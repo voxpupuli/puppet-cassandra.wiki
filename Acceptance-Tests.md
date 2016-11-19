@@ -29,10 +29,14 @@ CONFIG:
 ```
 For this to work, change the values for NODENAME, PLAFORM, COMMAND and IMAGE_COMMANDS with the relevant value from the table below:
 
-**Node Name**| **Platform** | **Image** | **Command**      | **Image Commands**
--------------|--------------|-----------|-------------------|-------------------
-centos6      | el-6-x86_64  | centos:6  | '["/sbin/init"]'  | 'yum -y install gcc tar'
-centos7      | el-7-x86_64  | centos:7  | ''["/sbin/init"]' | 'yum -y install gcc tar systemd-container initscripts'
+**Node Name**| **Platform**      | **Image**    | **Command**      | **Image Commands**
+-------------|-------------------|--------------|------------------|-------------------
+centos6      | el-6-x86_64       | centos:6     | '["/sbin/init"]' | 'yum -y install gcc tar'
+centos7      | el-7-x86_64       | centos:7     | '["/sbin/init"]' | 'yum -y install gcc tar systemd-container initscripts'
+debian8      | debian-8-amd64    | debian:8     | '["/sbin/init"]' | 'apt-get install -y locales-all net-tools sudo ufw wget'
+ubuntu1204   | ubuntu-1204-amd64 | ubuntu:12.04 | '["/sbin/init"]' | 'apt-get install -y iptables sudo'
+ubuntu1404   | ubuntu-14.04-x64  | ubuntu:14.04 | N/A              | 'apt-get install -y iptables sudo'
+ubuntu1604   | ubuntu-16.04-x64  | ubuntu:16.04 | '["/sbin/init"]' | 'apt-get install -y locales-all net-tools sudo ufw wget ntp python-pip python-minimal'
 
 So for example, the node file to test against CentOS 6 would look something like this:
 
