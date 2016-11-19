@@ -1,11 +1,16 @@
 # Overview
 
-Acceptance tests are only run when a release (either a normal release or a hotfix) is about to be released because:
+Acceptance tests are only run when a release (either a normal release
+or a hotfix) is being prepared because:
 
 * The acceptance tests can be time consuming.
-* In the case of the `ec2` hypervisor tests, the incur a cost in the form of AWS fees.
+* In the case of the `ec2` hypervisor tests, the incur a cost in the
+  form of AWS fees.
 
-With the exception of the Debian 7 tests which run on Docker (with the `docker` hypervisor) all tests run on AWS using the `ec2` hypervisor.
+With the exception of the Debian 7 tests which run on Docker (with the
+`docker` hypervisor) all tests run on AWS using the `ec2` hypervisor.
+The tests are triggered from [CircleCI]
+(https://circleci.com/gh/locp/cassandra).
 
 # Docker
 
@@ -55,3 +60,10 @@ CONFIG:
   type: foss
   log_level: notice
 ```
+
+# Useful Links
+
+* [Beaker EC2]
+  (https://github.com/puppetlabs/beaker/blob/master/docs/how_to/hypervisors/ec2.md)
+* [Beaker Docker]
+  (https://github.com/puppetlabs/beaker/blob/master/docs/how_to/hypervisors/docker.md)
