@@ -6,7 +6,6 @@
   * [Version 1.X.Y Template Defaults Shown As 2.X.Y Hash](https://github.com/locp/cassandra/wiki/Version-1.X.Y-Template-Defaults-Shown-As-2.X.Y-Hash)
 
 * [Preparing for a Release](https://github.com/locp/cassandra/wiki/Preparing-for-a-Release)
-  * [Acceptance (Beaker) Tests](https://github.com/locp/cassandra/wiki/Acceptance-(Beaker)-Tests)
 
 ### Links
 
