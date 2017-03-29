@@ -1,8 +1,9 @@
-The code below shows how the default values that were set by the template file could be transferred into a hash table suitable for the new API:
+The code below shows how the default values that were set by the template file (in version 1.X.Y of the module) could be transferred into a hash table suitable for the new API.  This could then be overridden by placing
+the specifically required values into `settings`:
 
 ```puppet
 class { 'cassandra':
-  settings => {
+  baseline_settings => {
     'authenticator'                            => 'AllowAllAuthenticator',
     'authorizer'                               => 'AllowAllAuthorizer',
     'auto_snapshot'                            => true,
@@ -12,7 +13,7 @@ class { 'cassandra':
     'client_encryption_options'                => {
       'enabled'           => false,
       'keystore'          => 'conf/.keystore',
-      'keystore_password' => 'cassandra'
+      'keystore_password' => 'cassandra',
     },
     'cluster_name'                             => 'Test Cluster',
     'column_index_size_in_kb'                  => 64,
@@ -63,22 +64,18 @@ class { 'cassandra':
     'rpc_port'                                 => 9160,
     'rpc_server_type'                          => 'sync',
     'saved_caches_directory'                   => '/var/lib/cassandra/saved_caches',
-    'seed_provider'                            => [
-      {
-        'class_name' => 'org.apache.cassandra.locator.SimpleSeedProvider',
-        'parameters' => [
-          {
-            'seeds' => '127.0.0.1'
-          }
-        ]
-      }
-    ],
+    'seed_provider'                            => [{
+      'class_name' => 'org.apache.cassandra.locator.SimpleSeedProvider',
+      'parameters' => [{
+        'seeds' => '127.0.0.1',
+      }],
+    }],
     'server_encryption_options'                => {
       'internode_encryption' => 'none',
       'keystore'             => 'conf/.keystore',
       'keystore_password'    => 'cassandra',
       'truststore'           => 'conf/.truststore',
-      'truststore_password'  => 'cassandra'
+      'truststore_password'  => 'cassandra',
     },
     'snapshot_before_compaction'               => false,
     'ssl_storage_port'                         => 7001,
@@ -92,7 +89,7 @@ class { 'cassandra':
     'trickle_fsync'                            => false,
     'trickle_fsync_interval_in_kb'             => 10240,
     'truncate_request_timeout_in_ms'           => 60000,
-    'write_request_timeout_in_ms'              => 2000
+    'write_request_timeout_in_ms'              => 2000,
   },
   ...
 }
